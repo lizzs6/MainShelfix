@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kontakt &amp; Support – MainShelfix</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Direkt zum Hauptinhalt springen</a>
+
+  <header>
+    <div class="container header-inner">
+      <a href="index.html" class="brand-logo" aria-label="MainShelfix Startseite">
+        <img src="assets/Logo1.png" alt="" width="36" height="36" style="margin-right: 0.6rem; border-radius: 6px;">
+        <span>MainShelfix</span>
+      </a>
+      <nav aria-label="Hauptnavigation">
+        <ul>
+          <li><a href="index.html">Shop</a></li>
+          <li><a href="about.html">Über uns &amp; Marken</a></li>
+          <li><a href="lizenz.html">Lizenz (EULA)</a></li>
+          <li><a href="medien.html">Medien &amp; Lizenzen</a></li>
+          <li><a href="kontakt.html" aria-current="page">Kontakt</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="container">
+    <article class="content-box">
+      <h1>Kontakt &amp; Kundensupport</h1>
+      <p>
+        Du hast Fragen zu unseren Software-Editionen, oder den Inhalt von unserem Webshop? Unser Support-Team hilft dir gerne weiter.
+      </p>
+
+      <div class="grid" style="margin-top: 1.5rem;">
+        <section class="card" aria-labelledby="direct-contact-heading">
+          <div>
+            <h2 id="direct-contact-heading" style="margin-top: 0;">Kontakt</h2>
+            <p>
+              <strong>MainShelfix Learning GmbH</strong><br>
+              Beispielstraße 2<br>
+              1040 Wien, Österreich
+            </p>
+            <ul>
+              <li><strong>Allgemeines:</strong> <a href="mailto:office@mainshelfix.example">office@mainshelfix.example</a></li>
+              <li><strong>Datenschutz:</strong> <a href="mailto:datenschutz@mainshelfix.example">datenschutz@mainshelfix.example</a></li>
+              <li><strong>Barrierefreiheit:</strong> <a href="mailto:barrierefreiheit@mainshelfix.example">barrierefreiheit@mainshelfix.example</a></li>
+              <li><strong>Telefon:</strong> +43 1234567890</li>
+            </ul>
+          </div>
+        </section>
+
+        <section class="card" aria-labelledby="form-heading">
+          <div>
+            <h2 id="form-heading" style="margin-top: 0;">Nachricht senden</h2>
+            <form id="contact-form" onsubmit="handleContactSubmit(event)">
+              <div style="margin-bottom: 1rem;">
+                <label for="contact-name" style="display: block; font-weight: 700; margin-bottom: 0.35rem;">
+                  Name *
+                </label>
+                <input
+                  type="text"
+                  id="contact-name"
+                  name="name"
+                  autocomplete="name"
+                  required
+                  aria-required="true"
+                  style="width: 100%; min-height: 44px; padding: 0.6rem 0.75rem; font-family: inherit; font-size: 1rem; border: 1px solid var(--border-color); border-radius: var(--radius);"
+                >
+              </div>
+
+              <div style="margin-bottom: 1rem;">
+                <label for="contact-email" style="display: block; font-weight: 700; margin-bottom: 0.35rem;">
+                  E-Mail-Adresse *
+                </label>
+                <input
+                  type="email"
+                  id="contact-email"
+                  name="email"
+                  autocomplete="email"
+                  required
+                  aria-required="true"
+                  style="width: 100%; min-height: 44px; padding: 0.6rem 0.75rem; font-family: inherit; font-size: 1rem; border: 1px solid var(--border-color); border-radius: var(--radius);"
+                >
+              </div>
+
+              <div style="margin-bottom: 1rem;">
+                <label for="contact-topic" style="display: block; font-weight: 700; margin-bottom: 0.35rem;">
+                  Anliegen
+                </label>
+                <select
+                  id="contact-topic"
+                  name="topic"
+                  style="width: 100%; min-height: 44px; padding: 0.6rem 0.75rem; font-family: inherit; font-size: 1rem; border: 1px solid var(--border-color); border-radius: var(--radius); background-color: var(--bg-surface);"
+                >
+                  <option value="lizenz">Frage zu Student- oder Pro-Lizenz</option>
+                  <option value="support">Technischer Support &amp; Download</option>
+                  <option value="barrierefreiheit">Feedback zur Barrierefreiheit</option>
+                  <option value="datenschutz">Datenschutzanfrage</option>
+                </select>
+              </div>
+
+              <div style="margin-bottom: 1rem;">
+                <label for="contact-message" style="display: block; font-weight: 700; margin-bottom: 0.35rem;">
+                  Nachricht *
+                </label>
+                <textarea
+                  id="contact-message"
+                  name="message"
+                  rows="4"
+                  required
+                  aria-required="true"
+                  style="width: 100%; padding: 0.6rem 0.75rem; font-family: inherit; font-size: 1rem; border: 1px solid var(--border-color); border-radius: var(--radius);"
+                ></textarea>
+              </div>
+
+              <p style="font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0.75rem;">
+                Hinweise zur Verarbeitung ihrer angegebenen Daten finden Sie in der <a href="datenschutz.html">Datenschutzerklärung</a>.
+              </p>
+
+              <button type="submit" class="btn">Nachricht senden</button>
+            </form>
+
+            <div id="contact-status" class="status-box" role="status" aria-live="polite" hidden></div>
+          </div>
+        </section>
+      </div>
+    </article>
+  </main>
+
+  <footer>
+    <div class="container">
+      <nav aria-label="Rechtliche Informationen">
+        <ul class="footer-links">
+          <li><a href="impressum.html">Impressum</a></li>
+          <li><a href="datenschutz.html">Datenschutz</a></li>
+          <li><a href="barrierefreiheit.html">Barrierefreiheitserklärung</a></li>
+          <li><a href="lizenz.html">Lizenzbedingungen</a></li>
+          <li><a href="medien.html">Urheberrecht &amp; Medien</a></li>
+          <li><a href="kontakt.html" aria-current="page">Kontakt</a></li>
+        </ul>
+      </nav>
+      <p class="copyright">&copy; 2026 MainShelfix Learning GmbH, Wien. Alle Rechte vorbehalten.</p>
+    </div>
+  </footer>
+
+  <script>
+    function handleContactSubmit(event) {
+      event.preventDefault();
+      const name = document.getElementById('contact-name').value.trim();
+      const status = document.getElementById('contact-status');
+      status.hidden = false;
+      status.textContent = `Vielen Dank, ${name}! Ihre Nachricht wurde im Demo-Modus erfasst (keine Datenübertragung an einen Server).`;
+      event.target.reset();
+    }
+  </script>
+</body>
+</html>

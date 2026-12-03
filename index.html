@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MainShelfix – Dein digitales Wissensregal für strukturiertes Lernen</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Direkt zum Hauptinhalt springen</a>
+
+  <header>
+    <div class="container header-inner">
+        <a href="index.html" class="brand-logo" aria-label="MainShelfix Startseite">
+            <img src="assets/Logo1.png" alt="" width="36" height="36" style="margin-right: 0.6rem; border-radius: 6px;">
+            <span>MainShelfix</span>
+        </a>
+        <nav aria-label="Hauptnavigation">
+        <ul>
+          <li><a href="index.html" aria-current="page">Shop</a></li>
+          <li><a href="about.html">Über uns & Marken</a></li>
+          <li><a href="lizenz.html">Lizenz (EULA)</a></li>
+          <li><a href="medien.html">Medien & Lizenzen</a></li>
+          <li><a href="kontakt.html">Kontakt</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="container">
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="hero-grid">
+        <div>
+          <h1 id="hero-heading">Lernstoff ordnen, behalten und sicher abrufen.</h1>
+          <p class="lead">
+            MainShelfix ist die plattformübergreifende Lern- und Wissensmanagement-App für Studierende und Selbstlernende – einmal kaufen, dauerhaft offline und online nutzen.
+          </p>
+          <a href="#editionen" class="btn">Editionen entdecken</a>
+        </div>
+        <div>
+          <img
+            src="assets/laptopcoffee.jpg"
+            alt="Ein aufgeklappter Laptop neben einer warmen Kaffeetasse auf einem hellen Holztisch in einem ruhigen Lernbereich"
+            class="hero-img"
+            width="640"
+            height="427"
+          >
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="features-heading">
+      <h2 id="features-heading">Kernfunktionen von MainShelfix</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>Spaced-Repetition-Karteikarten</h3>
+          <p>Intelligente Wiederholungsintervalle sorgen dafür, dass Prüfungsstoff langfristig im Gedächtnis bleibt.</p>
+        </article>
+        <article class="card">
+          <h3>Interaktives Wissensregal</h3>
+          <p>Verknüpfe Vorlesungsnotizen, Zusammenfassungen und Mindmaps übersichtlich nach Modulen.</p>
+        </article>
+        <article class="card">
+          <h3>Fokus-Timer & Offline-Modus</h3>
+          <p>Arbeite mit dem integrierten Pomodoro-Timer und exportiere deine Lernsets jederzeit als PDF.</p>
+        </article>
+      </div>
+    </section>
+
+    <section aria-labelledby="media-demo-heading" style="margin-top: 3rem;">
+      <h2 id="media-demo-heading">Lern-Workflow & Fokus-Timer Vorschau</h2>
+      <div class="grid">
+        <article class="card">
+          <div>
+            <h3>Konzentriertes Arbeiten am Laptop</h3>
+            <video class="media-video" controls muted playsinline preload="metadata">
+              <source src="assets/typing.webm" type="video/webm">
+              Ihr Browser unterstützt das HTML5-Video-Tag nicht.
+            </video>
+          </div>
+          <p class="media-caption">
+            Videobeschreibung (stummgeschaltet): Nahaufnahme von Händen beim schnellen Tippen auf einer Laptop-Tastatur während einer Lern- und Schreibsession.
+          </p>
+        </article>
+
+        <article class="card">
+          <div>
+            <h3>Pomodoro-Fokus-Timer Signal</h3>
+            <p>
+              Sobald eine Lerneinheit in MainShelfix endet, informiert dich ein dezenter Signalton. Teste den Timer-Sound direkt hier:
+            </p>
+            <audio id="timer-beep" controls preload="metadata" style="width: 100%; margin-top: 0.5rem;">
+              <source src="assets/Simple_Happy_Beep.ogg" type="audio/ogg">
+              Ihr Browser unterstützt das HTML5-Audio-Tag nicht.
+            </audio>
+            <button type="button" class="btn" onclick="triggerTimerDemo()">
+              Timer-Signal abspielen
+            </button>
+            <div id="timer-status" class="status-box" role="status" aria-live="polite" hidden></div>
+          </div>
+          <p class="media-caption">
+            Audiobeschreibung: Kurzer, freundlicher Zwei-Ton-Signalton (1,1 Sekunden) als akustisches Ende einer Lerneinheit.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section id="editionen" aria-labelledby="shop-heading" style="margin-top: 3rem;">
+      <h2 id="shop-heading">MainShelfix Lizenzen (Einmalverkauf)</h2>
+      <div class="grid">
+        <article class="card">
+          <div>
+            <span class="badge">Für Einzelpersonen</span>
+            <h3>MainShelfix Student</h3>
+            <p class="price">29,00 € <span style="font-size: 0.9rem; font-weight: 400;">inkl. USt.</span></p>
+            <ul>
+              <li>Dauerhafte Einzellizenz (1 Gerät)</li>
+              <li>Karteikarten- & Notizsystem</li>
+              <li>Offline-Modus & PDF-Export</li>
+            </ul>
+          </div>
+          <button type="button" class="btn" onclick="addToCart('MainShelfix Student (29,00 €)')">
+            In den Warenkorb
+          </button>
+        </article>
+
+        <article class="card">
+          <div>
+            <span class="badge">Beliebt</span>
+            <h3>MainShelfix Pro</h3>
+            <p class="price">49,00 € <span style="font-size: 0.9rem; font-weight: 400;">inkl. USt.</span></p>
+            <ul>
+              <li>Dauerhafte Mehrplatzlizenz (bis zu 3 Geräte)</li>
+              <li>Alle Student-Funktionen + Mindmap-Studio</li>
+              <li>Unbegrenzte Audio- & Datei-Anhänge</li>
+            </ul>
+          </div>
+          <button type="button" class="btn" onclick="addToCart('MainShelfix Pro (49,00 €)')">
+            In den Warenkorb
+          </button>
+        </article>
+      </div>
+
+      <div id="cart-status" class="status-box" role="status" aria-live="polite" hidden></div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <nav aria-label="Rechtliche Informationen">
+        <ul class="footer-links">
+          <li><a href="impressum.html">Impressum</a></li>
+          <li><a href="datenschutz.html">Datenschutz</a></li>
+          <li><a href="barrierefreiheit.html">Barrierefreiheitserklärung</a></li>
+          <li><a href="lizenz.html">Lizenzbedingungen</a></li>
+          <li><a href="medien.html">Urheberrecht & Medien</a></li>
+          <li><a href="kontakt.html">Kontakt</a></li>
+        </ul>
+      </nav>
+      <p class="copyright">© 2026 MainShelfix Learning GmbH, Wien. Alle Rechte vorbehalten.</p>
+    </div>
+  </footer>
+
+  <script>
+    function addToCart(productName) {
+      const box = document.getElementById('cart-status');
+      box.hidden = false;
+      box.textContent = `„${productName}“ wurde dem Warenkorb hinzugefügt (Demo-Checkout ohne Zahlungsabwicklung).`;
+    }
+
+    function triggerTimerDemo() {
+      const audio = document.getElementById('timer-beep');
+      const status = document.getElementById('timer-status');
+      audio.currentTime = 0;
+      audio.play();
+      status.hidden = false;
+      status.textContent = 'Lerneinheit abgeschlossen - Timer-Signalton wurde abgespielt.';
+    }
+  </script>
+</body>
+</html>
